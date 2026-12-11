@@ -39,7 +39,7 @@
   <sub><code>// eating bugs &amp; processing backend tasks...</code></sub>
 </p>
 
-### 🛠 Технологический стек / Tech Stack
+### ⚒️ Технологический стек / Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-1f2328?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
