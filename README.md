@@ -53,11 +53,14 @@
   <img src="https://img.shields.io/badge/Git-1f2328?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/aiogram-1f2328?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="aiogram" />
   <img src="https://img.shields.io/badge/Flutter-1f2328?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Redis-1f2328?style=for-the-badge&logo=redis&logoColor=D82C20" alt="Redis" />
+  <img src="https://img.shields.io/badge/Alembic-1f2328?style=for-the-badge" alt="Alembic" />
 </p>
 
 - **Core & Backend:** Python, FastAPI, REST API, HTTP, OOP, SOLID, Uvicorn
-- **Data:** PostgreSQL, SQL, SQLAlchemy, Pydantic
-- **Testing & Tools:** Pytest, Unit Testing, Docker, Kubernetes, Linux, Git, CI/CD, Postman
+- **Data:** PostgreSQL, SQL, SQLAlchemy, Alembic, Pydantic
+- **Caching & Message Brokers:** Redis
+- **Testing & Tools:** Pytest, Unit Testing, Docker, Kubernetes, Linux, Git, CI/CD, Postman, Loguru
 - **Bots (опыт / experience):** aiogram
 - **Mobile (опыт / experience):** Flutter (Dart)
 
